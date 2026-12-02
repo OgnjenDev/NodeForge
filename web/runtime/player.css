@@ -1,0 +1,8 @@
+#client { position: fixed; inset: 0; overflow: hidden; }
+#console { position: fixed; left: 4px; right: 4px; bottom: 4px; height: min(170px, 60vh); z-index: 4000; }
+#console[hidden] { display: none; }
+#console .log { flex: 1; overflow: auto; background: #fff; color: #000; font: 11px Consolas, "Courier New", monospace; padding: 3px; user-select: text; white-space: pre-wrap; margin-top: 2px; }
+#console .warn { color: #8a5a00; }
+#console .error { color: #b00000; }
+.nf-fatal { position: fixed; inset: 0; z-index: 9000; display: grid; place-items: center; background: rgba(0,0,0,.35); padding: 12px; }
+.nf-fatal .r-window { max-width: 420px; }

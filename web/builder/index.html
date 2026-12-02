@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-theme="win98">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NodeForge</title>
+<link rel="icon" href="/ui/logo.png">
+<link rel="stylesheet" href="/shared/retro.css">
+<link rel="stylesheet" href="/ui/css/builder.css">
+<style id="design-grid"></style>
+</head>
+<body>
+<div id="app">
+  <header class="r-title" id="app-bar">
+    <img src="/ui/logo.png" alt=""><span class="r-title-text" id="app-title">NodeForge</span>
+    <button type="button" class="r-tbtn" id="win-min" title="Minimize" hidden>_</button>
+    <button type="button" class="r-tbtn" id="win-max" title="Maximize / Restore" hidden>□</button>
+    <button type="button" class="r-tbtn" id="win-close" title="Exit NodeForge">✕</button>
+  </header>
+  <nav id="menubar"></nav>
+  <div id="toolbar" role="toolbar"></div>
+  <div id="main-tabs" role="tablist">
+    <button type="button" role="tab" id="tab-code" class="main-tab">Code</button>
+    <button type="button" role="tab" id="tab-window" class="main-tab sel">Window</button>
+  </div>
+  <div id="workspace" class="no-project">
+    <section id="view-window" class="view">
+      <aside class="panel side" id="left-window">
+        <div class="panel-title">UI Elements</div>
+        <div class="r-field fill" id="element-library"></div>
+      </aside>
+      <div class="splitter" data-target="left-window" data-axis="x" data-sign="1"></div>
+      <div class="center">
+        <div class="tool-strip" id="design-tools"></div>
+        <div id="design-scroll" tabindex="0"></div>
+      </div>
+      <div class="splitter" data-target="right-window" data-axis="x" data-sign="-1"></div>
+      <aside class="panel side" id="right-window">
+        <div class="panel-title">Hierarchy</div>
+        <input class="r-field" id="hierarchy-search" placeholder="Search element IDs..." spellcheck="false">
+        <div class="r-field" id="hierarchy"></div>
+        <div class="panel-title">Properties</div>
+        <div class="fill scroll" id="inspector"></div>
+      </aside>
+    </section>
+    <section id="view-code" class="view" hidden>
+      <aside class="panel side" id="left-code">
+        <div class="panel-title">Node Library</div>
+        <input class="r-field" id="node-search" placeholder="Search nodes..." spellcheck="false">
+        <div class="r-field fill" id="node-library"></div>
+        <div class="panel-title"><span>Variables</span><span class="grow"></span><button type="button" class="r-btn mini" id="add-variable">New...</button></div>
+        <div class="r-field" id="variable-list"></div>
+      </aside>
+      <div class="splitter" data-target="left-code" data-axis="x" data-sign="1"></div>
+      <div class="center">
+        <div class="graph-bar"><div id="graph-tabs"></div><div class="tool-strip" id="graph-tools"></div></div>
+        <div id="graph-canvas" tabindex="0"></div>
+      </div>
+      <div class="splitter" data-target="right-code" data-axis="x" data-sign="-1"></div>
+      <aside class="panel side" id="right-code">
+        <div class="panel-title">Node Properties</div>
+        <div class="fill scroll" id="node-inspector"></div>
+      </aside>
+    </section>
+  </div>
+  <div class="splitter horizontal" id="split-console" data-target="console-dock" data-axis="y" data-sign="-1" hidden></div>
+  <section class="panel" id="console-dock" hidden></section>
+  <footer id="statusbar"><span id="status-text">Ready</span><span id="status-info"></span><span id="status-state">No project</span></footer>
+</div>
+<div class="splash" id="splash">
+  <div class="r-window splash-box">
+    <div class="splash-art">
+      <img src="/ui/logo.png" alt="NodeForge logo">
+      <div><h1>NodeForge</h1><p>Visual Windows Application Builder</p></div>
+    </div>
+    <div class="splash-title">NodeForge Starting...</div>
+    <div class="el-progress splash-progress"><div id="splash-fill"></div></div>
+    <div id="splash-text">Initializing...</div>
+    <div class="r-field" id="splash-log"></div>
+  </div>
+</div>
+<script type="module" src="/ui/js/app.js"></script>
+</body>
+</html>
