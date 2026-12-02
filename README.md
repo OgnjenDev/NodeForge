@@ -85,8 +85,8 @@ Exporting does **not** compile new code. NodeForge contains a prebuilt player. O
 You only need [Go](https://go.dev/dl/) 1.24 or later. There are no third-party modules.
 
 ```bash
-git clone https://github.com/<your-name>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/OgnjenDev/NodeForge.git
+cd NodeForge
 ./build.sh
 ```
 
@@ -135,4 +135,4 @@ Bug reports and ideas are welcome. Please [open an issue](../../issues) and say 
 
 ## License
 
-No license has been chosen yet. Add a `LICENSE` file and update this section before sharing the code more widely.
+NodeForge is released under the [MIT License](LICENSE).
